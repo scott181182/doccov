@@ -1,0 +1,4 @@
+/target
+
+# Graphviz files for testing.
+*.dot
